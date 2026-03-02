@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=82", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shardrouter"
+version = "0.1.0"
+description = "A lightweight Python library for application-level database sharding with SQLAlchemy."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Sulav Thapa" }
+]
+keywords = ["sharding", "database", "sqlalchemy", "distributed-systems", "backend"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Database",
+    "Topic :: Software Development :: Libraries"
+]
+
+dependencies = [
+    "SQLAlchemy>=2.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=4.0",
+    "black>=24.0",
+    "ruff>=0.3.0",
+    "mypy>=1.8.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/sulavchhetri/shardrouter"
+Repository = "https://github.com/sulavchhetri/shardrouter"
+Issues = "https://github.com/sulavchhetri/shardrouter/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shardrouter*"]
